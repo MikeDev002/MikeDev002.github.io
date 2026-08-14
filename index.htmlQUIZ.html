@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+
+    <style>
+        #container{
+            display: grid;
+            grid-template-rows: repeat(2, auto);
+            grid-template-columns:repeat(1, 600px);
+            
+        }
+        #container1{
+           padding: 30px;
+           margin: 10px;
+           gap: 10px;
+        }
+        #quest1{
+            background-color: rgb(131, 109, 166);
+            text-align: center;
+            height: 100%;
+            margin: 10px
+        }
+        #container2{
+           padding: 30px;
+           margin: 10px;
+        }
+          #quest2{
+            background-color: rgb(131, 109, 166);
+            text-align: center;
+            margin: 15px;
+            height: 100%;
+        }
+         #container3{
+           padding: 30px;
+           margin: 10px;
+        }
+          #quest3{
+            background-color: rgb(131, 109, 166);
+        }
+         #container4{
+           padding: 30px;
+           margin: 10px;
+        }
+          #quest4{
+            background-color: rgb(131, 109, 166);
+        }
+         #container5{
+           padding: 30px;
+           margin: 10px;
+        }
+          #quest5{
+            background-color: rgb(131, 109, 166);
+        }
+        nav{
+            text-align: center;
+            
+        }
+        p{
+            font-size: 23px;
+        }
+        label{
+            display: flex;
+        }
+        input{
+             field-sizing: content;
+             width: 20px; /* tamanho inicial */
+            max-width: 400px; /* limite máximo */
+        }
+        .pontos{
+            display: flex;
+            justify-content: space-between;
+        }
+        .pontos > p {
+            margin: 0px;
+        }
+        .botao{
+            width: 200px;
+            height: 40px;
+        }
+
+        @media screen and (max-width: 768px) {
+        #container{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .quiz{
+            text-align: center;
+        }
+}
+
+    </style>
+</head>
+<body>
+
+    <h1 style="padding: 30px;" class="quiz">Quiz</h1>
+    <section id="container">
+      
+        <div id="container1">
+           <div class="pontos"> <p style="padding: 10px;background-color: #9ebbc8">1</p><p style="background-color: #9ebbc8 ;padding: 10px;" class="ganhoupontos" >10 pt</p></div>
+            <div style="display: flex;flex-direction: column;">
+            <p style="border: 2px solid #000;margin: 0px;padding: 10px" class="ptext1">Quantas pernas tem uma formiga ?</p>
+            <div style="border: 2px solid #000;padding: 10px;">
+          <label for=""><input type="radio" name="alt1" id="alt1"><p>4 pernas</p></label>  
+           <label for=""><input type="radio" name="alt2" id="alt2"><p>7 pernas</p></label>
+           <label for=""><input type="radio" name="alt3" id="alt3"><p>6 pernas</p></label> 
+           <div id="res1">Resultado</div>
+           </div>
+           </div>
+          
+        </div>
+       
+
+        <div id="container2">
+             <div class="pontos"> <p style="background-color: #9ebbc8;padding: 10px;">1</p><p style="background-color: #9ebbc8;padding: 10px;">10 pt</p></div>
+            <div style="display: flex;flex-direction: column;">
+            <p  style="border: 2px solid #000;margin: 0px;padding: 10px;" class="ptext2">Com Quantos metros um filhote de girafa nasce ?</p>
+            <div style="border: 2px solid #000;padding: 10px;">
+            <label for=""><input type="radio" name="alt4" id="alt4"><p>1,80 à 2 metros</p></label>  
+           <label for=""><input type="radio" name="alt5" id="alt5"><p>1,70 à 1,90 metros</p></label>
+           <label for=""><input type="radio" name="alt6" id="alt6"><p>1,90 à 2 metros</p></label> 
+           <div id="res2">Resultado</div>
+        </div>
+        </div>
+        </div>
+        
+
+        <div id="container3">
+             <div class="pontos"> <p style="background-color: #9ebbc8;padding: 10px;">1</p><p style="background-color: #9ebbc8;padding: 10px;">10 pt</p></div>
+            <div style="display: flex;flex-direction: column;">
+             <p  style="border: 2px solid #000;margin: 0px;padding: 10px;" class="ptext3">Uma onça pintada pode chegar á quantos km de velocidade ?</p>
+          <div  style="border: 2px solid #000;padding: 10px;">
+             <label for=""><input type="radio" name="alt7" id="alt7"><p>100km</p></label>  
+           <label for=""><input type="radio" name="alt8" id="alt8"><p>80km</p></label>
+           <label for=""><input type="radio" name="alt9" id="alt9"><p>95km</p></label> 
+           <div id="res3">Resultado</div>
+           </div>
+           </div>
+        </div>
+
+         <div id="container4">
+             <div class="pontos"> <p style="background-color: #9ebbc8;padding: 10px;">1</p><p style="background-color: #9ebbc8;padding: 10px;">10 pt</p></div>
+            <div style="display: flex;flex-direction: column;">
+             <p  style="border: 2px solid #000;margin: 0px;padding: 10px;" class="ptext4">Qual o nome da arvore que da o fruto chamado de cacau? ?</p>
+          <div  style="border: 2px solid #000;padding: 10px;">
+             <label for=""><input type="radio" name="alt10" id="alt10"><p>Cajueiro</p></label>  
+           <label for=""><input type="radio" name="alt11" id="alt11"><p>Cajuazeiro</p></label>
+           <label for=""><input type="radio" name="alt12" id="alt12"><p>Cacaueiro</p></label> 
+           <div id="res4">Resultado</div>
+           </div>
+           </div>
+        </div>
+        
+
+        
+         <div id="container5">
+             <div style="display: flex;align-items: center;justify-content: space-between;"><p style="background-color: #9ebbc8;padding: 10px;margin: 0px;">1</p><p style="background-color: #9ebbc8;padding: 10px;margin: 0px;">10 pt</p></div>
+            <div style="display: flex;flex-direction: column;">
+             <p style="border: 2px solid #000;margin: 0px;padding: 10px;" class="ptext5">Um solo fértil possuí qual das caracteristicas abaixo ?</p>
+          <div  style="border: 2px solid #000;padding: 10px;">
+             <label for=""><input type="radio" name="alt13" id="alt13"><p>Grande quantidade de húmus (matéria orgânica)</p></label>  
+           <label for=""><input type="radio" name="alt14" id="alt14"><p>Boa capacidade de reter água e ar (solo fofo)</p></label>
+           <label for=""><input type="radio" name="alt15" id="alt15"><p>Cor escura (tons de marrom-escuro ou preto)</p></label> 
+           <div id="res5">Resultado</div>
+           </div>
+        </div>
+        
+        </div>
+        <section style="display: flex;align-items: center;justify-content: center;gap: 20px;">
+        <div style="display: flex;flex-direction: column;">
+            <input class="botao" type="button" value="confirmar" onclick="confirmar()"> 
+            <button style="width: 200px;height: 40px;" onclick="location.reload()">Restart</button>
+        </div>
+        <div id="aprovacao">
+            Classificação:
+        </div>
+        </section>
+       <div style="display: flex;justify-content: center;"></div>
+    </section>
+    
+    <script>
+        
+        var p1 = window.document.querySelector('#alt1')
+        var p2 = window.document.querySelector('#alt2')
+        var p3 = window.document.querySelector('#alt3')
+        
+        var p4 = window.document.querySelector('#alt4')
+        var p5 = window.document.querySelector('#alt5')
+        var p6 = window.document.querySelector('#alt6')
+
+        var p7 = window.document.querySelector('#alt7')
+        var p8 = window.document.querySelector('#alt8')
+        var p9 = window.document.querySelector('#alt9')
+
+        var p10 = window.document.querySelector('#alt10')
+        var p11 = window.document.querySelector('#alt11')
+        var p12 = window.document.querySelector('#alt12')
+
+        var p13 = window.document.querySelector('#alt10')
+        var p14 = window.document.querySelector('#alt11')
+        var p15 = window.document.querySelector('#alt12')
+        var avaliacao = window.document.querySelector('.test')
+        var ganhopontos = window.document.querySelector('.ganhoupontos')
+        var text1 = window.document.querySelector('.ptext1')
+        var text2 = window.document.querySelector('.ptext2')
+        var text3 = window.document.querySelector('.ptext3')
+        var text4 = window.document.querySelector('.ptext4')
+        var text5 = window.document.querySelector('.ptext5')
+        var r1 = window.document.querySelector('#res1')
+        var r2 = window.document.querySelector('#res2')
+        var r3 = window.document.querySelector('#res3')
+        var r4 = window.document.querySelector('#res4')
+        var r5 = window.document.querySelector('#res5')
+
+
+        var a = window.document.querySelector('#aprovacao')
+        document.getElementById("meuBotao").addEventListener("click", function() {
+        location.reload();
+        });
+
+        
+        function confirmar(){
+             var pontos1 = 0
+            var pontos2 = 0
+            var pontos3 = 0
+            var pontos4 = 0
+            var pontos5 = 0
+
+            var pontuacaofinal = 30
+
+            if (p3.checked) {
+                text1.style.background = '#57DE62'
+                r1.innerHTML = 'Acertou'
+                var pontos1 = 10   
+
+            } else if (p1.checked || p2.checked){
+                text1.style.background = '#CC2121'
+                r1.innerHTML = 'errou'
+            }else{
+                r1.innerHTML = 'selecione uma das respostas'
+        }
+
+       if (p4.checked) {
+               text2.style.background = '#57DE62'
+                r2.innerHTML = 'Acertou'
+                var pontos2 = 10
+            } else if (p5.checked || p6.checked){
+                text2.style.background = '#CC2121'
+                r2.innerHTML = 'Errado'
+            }else{
+                r2.innerHTML = 'selecione uma das respostas'
+        }
+
+        if (p8.checked) {
+              text3.style.background = '#57DE62'
+                r3.innerHTML = 'Acertou'
+            var pontos3 = 10
+        } else if(p7.checked || p9.checked){
+            text3.style.background = '#CC2121'
+            r3.innerHTML = 'Errado'
+        }else{
+            r3.innerHTML = 'Selecione uma das caixas'
+        }
+
+        if (p12.checked) {
+              text4.style.background = '#57DE62'
+                r4.innerHTML = 'Acertou'
+            var pontos4 =10
+        } else if(p10.checked || p11.checked){
+            text4.style.background = '#CC2121'
+            r4.innerHTML = 'Errado'
+        }else{
+            r4.innerHTML = 'Selecione uma das caixas'
+        }
+
+        if (p15.checked) {
+              text5.style.background = '#57DE62'
+                r5.innerHTML = 'Acertou'
+            var pontos5 = 10
+        } else if(p13.checked || p14.checked){
+            text5.style.background = '#CC2121'
+            r5.innerHTML = 'Errado'
+        }else{
+            r5.innerHTML = 'Selecione uma das caixas'
+        }
+
+        var soma = pontos1 + pontos2 + pontos3 + pontos4 + pontos5    
+        if (soma >= pontuacaofinal) {
+            a.innerHTML = `Parebéns você fez ${soma} pontos. Passou de fase`
+            window.alert('Parebéns você passou de fase')
+        } else{
+            a.innerHTML = `Sua pontuação foi de: ${soma} pontos. A potuação mínima é 30. Tente novamente`
+        }
+        
+        
+    }
+
+        
+        
+    </script>
+</body>
+</html>
